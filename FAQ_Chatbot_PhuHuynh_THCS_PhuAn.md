@@ -231,5 +231,7 @@ NỘI QUY THI ĐUA LỚP 8A3 – NĂM HỌC 2025-2026
 - Loại Chưa đạt: (CĐ): <=84 điểm
 - Hàng tuần: Tuyên dương học sinh có điểm trung bình cao, nhắc nhở học sinh vi phạm.
 - Hàng tháng: Những học sinh có điểm trung bình cao nhất tháng sẽ được tuyên dương, khen thưởng.
+- Thời khóa biểu áp dụng gần nhất
+- 
 
   
